@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health Insurance Mini</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">🏥 InsureSmart</div>
+<nav>
+
+  <!-- DROPDOWN -->
+  <div class="dropdown">
+    <a href="#">Plans ▾</a>
+
+    <div class="dropdown-content"> 
+  <ul>
+    <li>HDFC Ergo Optima Secure</li>
+    <li>ICICI Lombard Elevate</li>
+    <li>Niva Bupa ReAssure</li>
+    <li>Care Supreme</li>
+</ul>
+    </div>
+  </div>
+
+  <a href="#">Benefits</a>
+  <a href="#">Support</a>
+
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Compare Health Insurance Plans</h1>
+  <p>Find the best policy for you & your family in minutes</p>
+  <button onclick="scrollToForm()">Get Started</button>
+</section>
+
+<!-- FORM -->
+<section class="form-section" id="form">
+  <h2>Get Free Quotes</h2>
+
+  <div class="form-grid">
+    <input id="age" type="number" placeholder="Age">
+    
+    <select id="gender">
+      <option>Male</option>
+      <option>Female</option>
+    </select>
+
+    <input id="family" type="number" placeholder="Family Members">
+
+    <select id="city">
+      <option value="1.2">Metro City</option>
+      <option value="1">Tier 2</option>
+      <option value="0.8">Tier 3</option>
+    </select>
+
+    <button onclick="recommend()">View Plans</button>
+  </div>
+</section>
+
+<!-- FILTER -->
+<section class="filter">
+<select id="companyFilter" onchange="recommend()">
+  <option value="all">All Companies</option>
+  <option>HDFC Ergo</option>
+  <option>ICICI Lombard</option>
+  <option>Care Health</option>
+  <option>Niva Bupa</option>
+  <option>Star Health</option>
+</select>
+  <label>Filter by Price:</label>
+  <select id="priceFilter" onchange="recommend()">
+    <option value="all">All</option>
+    <option value="low">Below ₹10,000</option>
+    <option value="high">Above ₹10,000</option>
+  </select>
+</section>
+
+<!-- PLAN CARDS -->
+<section id="plans" class="plans"></section>
+
+<!-- BENEFITS -->
+<section class="benefits">
+  <h2>Why Choose Us?</h2>
+  <div class="benefit-grid">
+<div class="card">
+    <i class="fa-solid fa-file-invoice-dollar"></i>
+    <h3>Tax Benefits</h3>
+    <p>Save tax under Section 80D</p>
+
+    <div class="tax-box">
+      <input id="taxAge" type="number" placeholder="Your Age">
+      <input id="taxPremium" type="number" placeholder="Premium Paid">
+      <button onclick="calculateTax()">Calculate</button>
+      <p id="taxResult"></p>
+    </div>
+  </div>
+
+</div>
+
+    <div class="card">
+      <i class="fa-solid fa-indian-rupee-sign"></i>
+      <h3>Affordable</h3>
+      <p>Best premiums guaranteed</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-headset"></i>
+      <h3>24x7 Support</h3>
+      <p>We’re always here to help</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>© 2026 InsureSmart | Disclaimer: Demo website</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
